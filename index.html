@@ -109,7 +109,7 @@
                         <div v-for="product in sortedProducts" :key="product._id">
                             <h2>{{product.subject}}</h2>
 
-                            <img v-bind:src="'http://localhost:3000' + product.image">
+                            <img v-bind:src="'https://m00987952-after-school.onrender.com' + product.image">
 
                             <p>Location: {{product.location}}</p>
                             <p>Space: {{product.space - cartCount(product._id)}}</p>
@@ -167,7 +167,7 @@
                     >
                         <h2>{{product.subject}}</h2>
 
-                        <img v-bind:src="'http://localhost:3000' + product.image">
+                        <img v-bind:src="'https://m00987952-after-school.onrender.com' + product.image">
 
                         <p>Location: {{product.location}}</p>
                         <p>Price: {{product.price}}</p>
@@ -328,7 +328,7 @@
 
             methods: {
                 async  getLesson() {
-                const url = "http://localhost:3000/lessons";
+                const url = "https://m00987952-after-school.onrender.com/lessons";
                 try {
                     const response = await fetch(url);
                     if (!response.ok) {
@@ -348,7 +348,7 @@
                 },
                 async getTeachers() {
                     try {
-                        const response = await fetch("http://localhost:3000/teachers");
+                        const response = await fetch(" https://m00987952-after-school.onrender.com/teachers");
 
                         if (!response.ok) {
                             throw new Error("Unable to retrieve teachers");
@@ -373,7 +373,7 @@
                     try {
 
                         const response = await fetch(
-                            "http://localhost:3000/teachers/" +
+                            " https://m00987952-after-school.onrender.com/teachers/" +
                             this.selectedTeacher +
                             "/lessons"
                         );
@@ -468,7 +468,7 @@
                     };
 
                     try {
-                        const url = "http://localhost:3000/orders";
+                        const url = "https://m00987952-after-school.onrender.com/orders";
 
                         const response = await fetch(url, {
                             method: "POST",
@@ -495,7 +495,7 @@
                             let newSpace = product.space - course.quantity;
 
                             const updateResponse = await fetch(
-                                "http://localhost:3000/lesson/" + course.lessonID,
+                                " https://m00987952-after-school.onrender.com/lesson/" + course.lessonID,
                                 {
                                     method: "PUT",
                                     headers: {
@@ -526,7 +526,7 @@
                 async searchLessons() {
                     try {
                         const response = await fetch(
-                            "http://localhost:3000/search/" +
+                            "https://m00987952-after-school.onrender.com/search/" +
                             encodeURIComponent(this.searchQuery)
                         );
 
