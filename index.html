@@ -553,7 +553,8 @@
             },
             computed: {
                 isFormValid() {
-                    return this.validateName(this.order.FirstName) &&
+                    return this.cartItemCount > 0 &&
+                        this.validateName(this.order.FirstName) &&
                         this.validateName(this.order.LastName) &&
                         this.validatePhone(this.order.PhoneNumber) &&
                         this.order.address.trim() !== '' &&
