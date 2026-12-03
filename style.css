@@ -13,8 +13,14 @@ header {
     color: white;
     padding: 20px;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
+    position: relative;
+}
+
+header h1 {
+    margin: 0;
+    text-align: center;
 }
 
 /* Main content and headings */
@@ -22,9 +28,6 @@ main {
     margin: 20px;
 }
 
-h1 {
-    align-content: center;
-}
 
 h2 {
     color: #1565c0;
