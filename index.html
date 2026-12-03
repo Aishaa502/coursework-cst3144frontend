@@ -536,6 +536,9 @@
                             "https://m00987952-after-school.onrender.com/search/" +
                             encodeURIComponent(this.searchQuery)
                         );
+                        if (!response.ok) {
+                            throw new Error("Search failed");
+                        }
 
                         this.products = await response.json();
 
