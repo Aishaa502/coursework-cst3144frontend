@@ -1,4 +1,5 @@
 
+/* General page styling */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -6,7 +7,7 @@ body {
     color: #243b53;
 }
 
-
+/* Header styling */
 header {
     background-color: #1565c0;
     color: white;
@@ -16,7 +17,7 @@ header {
     align-items: center;
 }
 
-
+/* Main content and headings */
 main {
     margin: 20px;
 }
@@ -29,7 +30,7 @@ h3 {
     color: #1976d2;
 }
 
-
+/* Button styling and hover effects */
 button {
     background-color: #1976d2;
     color: white;
@@ -50,7 +51,7 @@ button:disabled {
     cursor: not-allowed;
 }
 
-
+/* Search section styling */
 .search-section {
     background-color: white;
     padding: 20px;
@@ -81,13 +82,12 @@ button:disabled {
     box-shadow: 0 0 4px rgba(25, 118, 210, 0.3);
 }
 
-
+/* Shop layout and sidebar styling */
 .shop-layout {
     display: flex;
     align-items: flex-start;
     gap: 20px;
 }
-
 
 .sidebar {
     width: 230px;
@@ -119,7 +119,7 @@ button:disabled {
     padding: 10px;
 }
 
-
+/* Products section and product cards */
 .products-section {
     flex: 1;
     min-width: 0;
@@ -152,7 +152,7 @@ button:disabled {
     object-fit: cover;
 }
 
-
+/* Styling for other content sections */
 body #app main > div:not(.shop-layout) {
     color: #243b53;
 }
@@ -166,7 +166,7 @@ body #app main > div:not(.shop-layout) p {
     line-height: 1.6;
 }
 
-
+/* Form and input styling */
 form {
     background-color: white;
     padding: 20px;
@@ -177,7 +177,7 @@ input {
     accent-color: #1976d2;
 }
 
-
+/* Responsive design for mobile screens */
 @media (max-width: 700px) {
     .shop-layout {
         flex-direction: column;
