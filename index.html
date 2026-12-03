@@ -451,7 +451,7 @@
                 },
                 
                 async submitForm() {
-                    const courses = this.products
+                    const courses = this.allProducts
                         .filter(product => this.cartCount(product._id) > 0)
                         .map(product => ({
                             lessonID: product._id,
@@ -492,7 +492,7 @@
 
                         for (let course of courses) {
 
-                            let product = this.products.find(
+                            let product = this.allProducts.find(
                                 p => p._id === course.lessonID
                             );
 
@@ -518,6 +518,9 @@
                             product.space = newSpace;
                         }
                         this.cart = [];
+                        this.searchQuery = '';
+                        this.selectedTeacher = '';
+                        this.getLesson();
                         this.showProduct = true;
 
                     alert("Thank you for choosing us, Order submitted successfully!");
