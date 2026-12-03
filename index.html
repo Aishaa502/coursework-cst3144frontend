@@ -18,6 +18,10 @@
         </header>
         <main>
             <div v-if="showProduct">
+                <p v-if="loading">Loading lessons, please wait...</p>
+                <p v-if="error" style="color: red;">
+                    {{ error }}
+                </p>
                 <div class="search-section">
                     <h2>Search Lessons</h2>
 
